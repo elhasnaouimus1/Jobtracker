@@ -1,0 +1,20 @@
+{
+ "name": "JobTrack",
+ "dockerComposeFile": "docker-compose.yml",
+ "service": "app",
+ "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+ "features": {
+ "ghcr.io/devcontainers/features/node:1": { "version": "20" }
+ },
+ "forwardPorts": [8000, 5173],
+ "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libpq-dev libicu-dev && sudo docker-php-ex "customizations": {
+ "vscode": {
+ "extensions": [
+ "bmewburn.vscode-intelephense-client",
+ "dbaeumer.vscode-eslint",
+ "esbenp.prettier-vscode",
+ "bradlc.vscode-tailwindcss"
+ ]
+ }
+ }
+}

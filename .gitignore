@@ -1,0 +1,8 @@
+api/vendor/
+api/var/
+api/.env.local
+api/config/jwt/*.pem
+web/node_modules/
+web/dist/
+web/.env.local
+.DS_Store

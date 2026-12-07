@@ -5,4 +5,3 @@ api/config/jwt/*.pem
 web/node_modules/
 web/dist/
 web/.env.local
-.DS_Store

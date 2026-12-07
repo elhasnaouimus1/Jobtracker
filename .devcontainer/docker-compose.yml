@@ -1,18 +1,18 @@
 services:
- app:
- image: mcr.microsoft.com/devcontainers/php:8.3
- volumes:
- - ../..:/workspaces:cached
- network_mode: service:db
- command: sleep infinity
- db:
- image: postgres:16
- restart: unless-stopped
- volumes:
- - db-data:/var/lib/postgresql/data
- environment:
- POSTGRES_DB: jobtrack
- POSTGRES_USER: app
- POSTGRES_PASSWORD: secret
+  app:
+    image: mcr.microsoft.com/devcontainers/php:8.3
+    volumes:
+      - ../..:/workspaces:cached
+    network_mode: service:db
+    command: sleep infinity
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: jobtrack
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: secret
 volumes:
- db-data:
+  db-data:
